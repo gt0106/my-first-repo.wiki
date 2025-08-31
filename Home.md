@@ -1,0 +1,6 @@
+Welcome to the my-first-repo wiki!
+# Installation
+Steps to install...
+
+# Usage
+How to use...
